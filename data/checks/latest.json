@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:37:20Z",
+ "generated": "2026-12-03T06:27:17Z",
  "latest": {
   "lexwork-steinhausen-city|switzerland/zug/steinhausen/acts": {
    "attempt": 1,
@@ -14,49 +14,67 @@
    },
    "census": {
     "checked": 8,
-    "current": 51,
+    "current": 50,
     "gone": 0,
     "held": 51,
     "not_at_source": 2,
     "out_of_scope": 2,
-    "pending": 0,
+    "pending": 1,
     "repo": 51,
     "source_in_scope": 51
    },
-   "check_id": "ch-lexwork-steinhausen-city-20261202T063055Z",
-   "commits": null,
+   "check_id": "ch-lexwork-steinhausen-city-20261203T062049Z",
+   "commits": {
+    "count": 2,
+    "from": "9fa269885e6b3c5ce2c84cb7ad3f7b562cba3f31",
+    "to": "e1e178eabd3285ea6bf0b85f8890cc5ba1ddba4e"
+   },
    "corpus": "switzerland/zug/steinhausen/acts",
    "error": null,
-   "finished": "2026-12-02T06:31:16Z",
+   "finished": "2026-12-03T06:21:23Z",
    "flags": [],
    "gap": 2,
    "note": "steinhausen.tlex.ch: index of 55 acts (55 in force); held 51; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 2 published only as PDF; 8 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "5.3-1"
+    ],
     "removed": []
    },
-   "requests": 16,
+   "requests": 17,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "5.3-1"
+    ],
     "removed": []
    },
    "snapshot": "55 entries, 55 in force (steinhausen.tlex.ch)",
    "source": "lexwork-steinhausen-city",
-   "started": "2026-12-02T06:30:55Z",
+   "started": "2026-12-03T06:20:49Z",
    "unexplained": 0,
    "update": {
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "5-3-1"
+     ],
+     "new_acts": []
+    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [],
+    "parts": [
+     "95-watch-20261203-001.json"
+    ],
     "pdf_only": 0,
-    "re_read": 0,
+    "re_read": 1,
     "unreadable": 0
    },
    "verify": {
