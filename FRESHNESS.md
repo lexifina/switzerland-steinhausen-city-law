@@ -8,8 +8,8 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Steinhausen: Systematische Sammlung (steinhausen.tlex.ch) · `switzerland/zug/steinhausen/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-02 06:31 UTC**.
-- Vorschriften hier: 51; aktuell gegenüber der Quelle: 51; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-03 06:21 UTC**.
+- Vorschriften hier: 51; aktuell gegenüber der Quelle: 50; an der Quelle geändert seit der Fassung hier: 1; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 8 der 51 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
 - Nicht veröffentlicht: 2 (hier vorhanden, an der Quelle nicht mehr: 2); ohne Grund: 0.
 
