@@ -1,6 +1,6 @@
 # Reglement Notorganisation
 
-SRS 5.3-1 · 1 versions, from 2002-08-12 (latest in force: 2002-08-12) · <https://steinhausen.tlex.ch/app/de/texts_of_law/5.3-1>
+SRS 5.3-1 · 2 versions, from 2002-08-12 (latest in force: 2002-08-13) · <https://steinhausen.tlex.ch/app/de/texts_of_law/5.3-1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -16,4 +16,4 @@ SRS 5.3-1 · 1 versions, from 2002-08-12 (latest in force: 2002-08-12) · <https
 | § 10 | [art-010.md](art-010.md) | 0 |  |
 | § 11 | [art-011.md](art-011.md) | 0 |  |
 | § 12 | [art-012.md](art-012.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 0 |  |
+| Titel und Ingress | [ingress.md](ingress.md) | 1 | 2002-08-13 |
