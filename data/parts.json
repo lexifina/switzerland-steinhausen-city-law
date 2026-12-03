@@ -65,6 +65,12 @@
     "9-4-1"
    ],
    "sha256": "2a978f93cf3f90e5ccc7d482cb5b83d5985f4ce6f079a2d2de7d86b66c9ff26c"
+  },
+  "95-watch-20261203-001.json": {
+   "acts": [
+    "5-3-1"
+   ],
+   "sha256": "0e4fc0baca6009dda417135f24218cab0ec818ee474024da8d1cb4c1b0357149"
   }
  },
  "schema": 1

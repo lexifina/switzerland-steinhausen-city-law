@@ -1,6 +1,6 @@
 # How this repository was made (Steinhausen (city))
 
-This file is written by the build on 2026-11-01, the day the source data was retrieved.
+This file is written by the build on 2026-12-03, the day the source data was retrieved.
 
 ## Sources
 
@@ -39,7 +39,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `4-7-1` | Richtlinie für Ehrungen | 1 | 2020-04-01 to 2020-04-01 |
 | `4-7-2` | Richtlinie über die Benützung der Bibliothek | 1 | 2025-01-01 to 2025-01-01 |
 | `4-8-1` | Richtlinie zur Förderung der Vereine | 2 | 2024-10-28 to 2026-01-01 |
-| `5-3-1` | Reglement Notorganisation | 1 | 2002-08-12 to 2002-08-12 |
+| `5-3-1` | Reglement Notorganisation | 2 | 2002-08-12 to 2002-08-13 |
 | `5-5-1` | Feuerwehr-Reglement | 1 | 2010-07-23 to 2010-07-23 |
 | `5-5-1-1` | Richtlinie zum Feuerwehrreglement | 1 | 2022-01-01 to 2022-01-01 |
 | `6-1-1` | Finanzstrategie der Gemeinde Steinhausen für die Jahre 2021 bis 2028 | 1 | 2020-09-21 to 2020-09-21 |
@@ -66,19 +66,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `8-7-1` | Richtlinie über die Vermietung von Alterswohnungen in der Zentrumsüberbauung Dreiklang | 1 | 2017-03-13 to 2017-03-13 |
 | `9-4-1` | Richtlinie über die Erhebung der Beherbergungsabgabe | 2 | 2015-01-01 to 2027-01-01 |
 
-The build made 68 commits:
+The build made 69 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 51 | first version of an act |
-| 17 | one law on its in-force day |
-| 0 | changes no amendment note explains, credited to the publisher |
+| 9 | baseline texts where the record starts |
+| 59 | named laws, court decisions and treaties |
+| 1 | changes no amendment note explains, credited to the publisher |
+| 0 | corrections to the existing record |
+| 0 | printing or layout changes |
 
 Other counts:
-- 10 commits on the branch `zukunft`: laws not yet in force on 2026-11-01.
+- 10 commits on the branch `zukunft`: laws not yet in force on 2026-12-03.
 - 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
 - 73 laws in the record.
-- 120 tags.
+- 121 tags.
 
 ## Dates
 
@@ -90,13 +92,13 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `d8db93d71ec5fd66276c31c3c609488b323d336bf3893fa13c736648edab822e` (851789 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `3024ff164c261807dfc4d5b7b1b4a2cde4357da1`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
-- Python 3.14.4; git version 2.53.0.
+- Corpus: sha256 `238a5e4a85169e2662671788b2bcaf99f45e55d94129a77787d8b030aab4ec34` (861466 bytes).
+- Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
+- Python 3.14.0; git version 2.52.0.windows.1.
 
 ## Checks
 
-68 versions of 51 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
+Not yet run for this build.
 
 No second build of this corpus has been compared yet.
 
@@ -110,7 +112,7 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
