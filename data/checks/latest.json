@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:34:09Z",
+ "generated": "2026-12-09T16:25:00Z",
  "latest": {
   "lexwork-steinhausen-city|switzerland/zug/steinhausen/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 51,
     "source_in_scope": 51
    },
-   "check_id": "ch-lexwork-steinhausen-city-20261208T062757Z",
+   "check_id": "ch-lexwork-steinhausen-city-20261209T161919Z",
    "commits": null,
    "corpus": "switzerland/zug/steinhausen/acts",
    "error": null,
-   "finished": "2026-12-08T06:28:17Z",
+   "finished": "2026-12-09T16:19:41Z",
    "flags": [],
-   "gap": 3,
+   "gap": 2,
    "note": "steinhausen.tlex.ch: index of 55 acts (55 in force); held 51; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 2 published only as PDF; 8 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "55 entries, 55 in force (steinhausen.tlex.ch)",
    "source": "lexwork-steinhausen-city",
-   "started": "2026-12-08T06:27:57Z",
+   "started": "2026-12-09T16:19:19Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
