@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Steinhausen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:50 UTC, Steinhausen: Systematische Sammlung (steinhausen.tlex.ch): 16 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 2 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-11 15:07 UTC, Steinhausen: Systematische Sammlung (steinhausen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Steinhausen: Systematische Sammlung (steinhausen.tlex.ch)](https://steinhausen.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:50 UTC | keine Änderung | beobachtet |
+| [Steinhausen: Systematische Sammlung (steinhausen.tlex.ch)](https://steinhausen.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:50 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261211t150712z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261211t140729z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261211t130736z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:08](checks/2026-12.md#ch-lexwork-steinhausen-city-20261211t120821z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:22](checks/2026-12.md#ch-lexwork-steinhausen-city-20261211t112215z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261211t100718z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261211t090717z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:30](checks/2026-12.md#ch-lexwork-steinhausen-city-20261211t053002z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:50](checks/2026-12.md#ch-lexwork-steinhausen-city-20261210t005034z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 2 (0) | keine Änderung | — |
 | [2026-12-09 16:19](checks/2026-12.md#ch-lexwork-steinhausen-city-20261209t161919z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 2 (0) | keine Änderung | — |
 | [2026-12-08 06:27](checks/2026-12.md#ch-lexwork-steinhausen-city-20261208t062757z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 3 (0) | keine Änderung | — |
