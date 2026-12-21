@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-20T16:54:38Z",
+ "generated": "2026-12-21T15:10:38Z",
  "latest": {
   "lexwork-steinhausen-city|switzerland/zug/steinhausen/acts": {
-   "attempt": 4,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-steinhausen-city-20261220T165137Z",
+   "check_id": "ch-lexwork-steinhausen-city-20261221T150724Z",
    "commits": null,
    "corpus": "switzerland/zug/steinhausen/acts",
    "error": "RuntimeError: switzerland-steinhausen-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-20T16:51:39Z",
+   "finished": "2026-12-21T15:07:25Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-steinhausen-city",
-   "started": "2026-12-20T16:51:37Z",
+   "started": "2026-12-21T15:07:24Z",
    "unexplained": 0,
    "verify": null
   }
