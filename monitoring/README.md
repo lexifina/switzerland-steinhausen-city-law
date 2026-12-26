@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Steinhausen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:07 UTC, Steinhausen: Systematische Sammlung (steinhausen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:25 UTC, Steinhausen: Systematische Sammlung (steinhausen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-steinhausen-city-20261226t212532z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-steinhausen-city-20261223t081017z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-steinhausen-city-20261223t052051z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261222t150757z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-steinhausen-city-20261222t141031z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:10](checks/2026-12.md#ch-lexwork-steinhausen-city-20261222t131011z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -124,9 +127,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-28 07:11](checks/2026-11.md#ch-lexwork-steinhausen-city-20261128t071122z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-28 06:42](checks/2026-11.md#ch-lexwork-steinhausen-city-20261128t064204z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-27 07:07](checks/2026-11.md#ch-lexwork-steinhausen-city-20261127t070731z) | lexwork-steinhausen-city | 17 | 0 | 0 | 0 | 2 (0) | keine Änderung | — |
-| [2026-11-26 07:13](checks/2026-11.md#ch-lexwork-steinhausen-city-20261126t071303z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 2 (0) | keine Änderung | — |
-| [2026-11-25 08:21](checks/2026-11.md#ch-lexwork-steinhausen-city-20261125t082132z) | lexwork-steinhausen-city | 22 | 0 | 0 | 0 | 4 (0) | keine Änderung | — |
-| [2026-11-24 12:48](checks/2026-11.md#ch-lexwork-steinhausen-city-20261124t124829z) | lexwork-steinhausen-city | 25 | 2 | 0 | 0 | 9 (0) | Änderungen gefunden | — |
 
 ## Selbst prüfen
 
