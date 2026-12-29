@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "1-1-1",
-   "path": "1-1-1",
+   "path": "1/1-1-1",
    "id": null,
    "eli": null,
    "title": "Gemeindeordnung",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "1-6-1",
-   "path": "1-6-1",
+   "path": "1/1-6-1",
    "id": "CRS, Beschluss vom 2024-09-23",
    "eli": null,
    "title": "Strategische Grundsätze 2024 bis 2027 – Digitalisierung",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "1-6-1-1",
-   "path": "1-6-1-1",
+   "path": "1/1-6-1-1",
    "id": "CRS, Beschluss vom 2024-06-10",
    "eli": null,
    "title": "Pflichtenheft für die Baukommission",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "1-6-1-2",
-   "path": "1-6-1-2",
+   "path": "1/1-6-1-2",
    "id": "CRS, Beschluss vom 2024-06-10",
    "eli": null,
    "title": "Pflichtenheft für die Energie- und Umweltkommission",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "1-6-1-3",
-   "path": "1-6-1-3",
+   "path": "1/1-6-1-3",
    "id": "CRS, Beschluss vom 2024-06-10",
    "eli": null,
    "title": "Pflichtenheft für die Feuerwehrkommission",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "1-6-1-4",
-   "path": "1-6-1-4",
+   "path": "1/1-6-1-4",
    "id": "CRS, Beschluss vom 2024-06-10",
    "eli": null,
    "title": "Pflichtenheft für die Finanzkommission",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "1-6-1-5",
-   "path": "1-6-1-5",
+   "path": "1/1-6-1-5",
    "id": "CRS, Beschluss vom 2024-06-10",
    "eli": null,
    "title": "Pflichtenheft für die Grundstückgewinnsteuerkommission",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "1-6-1-6",
-   "path": "1-6-1-6",
+   "path": "1/1-6-1-6",
    "id": "CRS, Beschluss vom 2024-06-10",
    "eli": null,
    "title": "Pflichtenheft für die Jugendbegleitgruppe",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "1-6-1-7",
-   "path": "1-6-1-7",
+   "path": "1/1-6-1-7",
    "id": "CRS, Beschluss vom 2024-06-10",
    "eli": null,
    "title": "Pflichtenheft für das Stimmbüro",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "1-6-1-8",
-   "path": "1-6-1-8",
+   "path": "1/1-6-1-8",
    "id": "CRS, Beschluss vom 2024-06-10",
    "eli": null,
    "title": "Pflichtenheft für die Tiefbaukommission",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "1-6-1-9",
-   "path": "1-6-1-9",
+   "path": "1/1-6-1-9",
    "id": "CRS, Beschluss vom 2024-09-16",
    "eli": null,
    "title": "Pflichtenheft für die Friedhofskommission",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "1-6-5",
-   "path": "1-6-5",
+   "path": "1/1-6-5",
    "id": null,
    "eli": null,
    "title": "Richtlinie über die Bestellung von ständigen Kommissionen",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "1-7-1",
-   "path": "1-7-1",
+   "path": "1/1-7-1",
    "id": "CRS, Beschluss vom 2023-12-14",
    "eli": null,
    "title": "Personalreglement für die Behörden und die Mitarbeitenden",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "2-1-1",
-   "path": "2-1-1",
+   "path": "2/2-1-1",
    "id": null,
    "eli": null,
    "title": "Richtlinie über die Gebühren im Beurkundungswesen",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "4-1-1",
-   "path": "4-1-1",
+   "path": "4/4-1-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die familien- und schulergänzende Kinderbetreuung",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "4-1-1-1",
-   "path": "4-1-1-1",
+   "path": "4/4-1-1-1",
    "id": null,
    "eli": null,
    "title": "Richtlinie über die familien- und schulergänzende Kinderbetreuung",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "4-2-1",
-   "path": "4-2-1",
+   "path": "4/4-2-1",
    "id": "CRS, Beschluss vom 2008-12-01",
    "eli": null,
    "title": "Reglement für die Benutzung von elektronischen Kommunikationsmittel, Internet und E-Mail an den Schulen",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "4-2-2",
-   "path": "4-2-2",
+   "path": "4/4-2-2",
    "id": "CRS, Beschluss vom 2021-06-10",
    "eli": null,
    "title": "Reglement über den Schulzahnarzt-Dienst",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "4-2-2-1",
-   "path": "4-2-2-1",
+   "path": "4/4-2-2-1",
    "id": "CRS, Beschluss vom 2021-04-12",
    "eli": null,
    "title": "Richtlinie zum Reglement über den Schulzahnarzt-Dienst",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "4-2-3",
-   "path": "4-2-3",
+   "path": "4/4-2-3",
    "id": "CRS 2026-05",
    "eli": null,
    "title": "Schul- und Disziplinarordnung der Schule Steinhausen",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "4-3-1",
-   "path": "4-3-1",
+   "path": "4/4-3-1",
    "id": "CRS, Beschluss vom 2019-06-06",
    "eli": null,
    "title": "Reglement der Musikschule",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "4-3-1-1",
-   "path": "4-3-1-1",
+   "path": "4/4-3-1-1",
    "id": "CRS, Beschluss vom 2019-04-29",
    "eli": null,
    "title": "Richtlinie der Musikschule",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "4-7-1",
-   "path": "4-7-1",
+   "path": "4/4-7-1",
    "id": "CRS, Beschluss vom 2020-03-23",
    "eli": null,
    "title": "Richtlinie für Ehrungen",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "4-7-2",
-   "path": "4-7-2",
+   "path": "4/4-7-2",
    "id": "CRS 2026-06",
    "eli": null,
    "title": "Richtlinie über die Benützung der Bibliothek",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "4-8-1",
-   "path": "4-8-1",
+   "path": "4/4-8-1",
    "id": null,
    "eli": null,
    "title": "Richtlinie zur Förderung der Vereine",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "5-3-1",
-   "path": "5-3-1",
+   "path": "5/5-3-1",
    "id": "CRS, Beschluss vom 2002-08-12",
    "eli": null,
    "title": "Reglement Notorganisation",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "5-5-1",
-   "path": "5-5-1",
+   "path": "5/5-5-1",
    "id": "CRS, Beschluss vom 2010-07-23",
    "eli": null,
    "title": "Feuerwehr-Reglement",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "5-5-1-1",
-   "path": "5-5-1-1",
+   "path": "5/5-5-1-1",
    "id": null,
    "eli": null,
    "title": "Richtlinie zum Feuerwehrreglement",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "6-1-1",
-   "path": "6-1-1",
+   "path": "6/6-1-1",
    "id": "CRS, Beschluss vom 2020-09-21",
    "eli": null,
    "title": "Finanzstrategie der Gemeinde Steinhausen für die Jahre 2021 bis 2028",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "6-6-1",
-   "path": "6-6-1",
+   "path": "6/6-6-1",
    "id": "CRS, Beschluss vom 2021-01-01",
    "eli": null,
    "title": "Richtlinie über die Benützung von öffentlichen Anlagen",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "6-6-2",
-   "path": "6-6-2",
+   "path": "6/6-6-2",
    "id": "CRS, Beschluss vom 2017-06-19",
    "eli": null,
    "title": "Richtlinie über die Benützung und den Betrieb der Sportanlage Feldheim",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "6-6-3",
-   "path": "6-6-3",
+   "path": "6/6-6-3",
    "id": null,
    "eli": null,
    "title": "Richtlinie über die Benützung und den Betrieb des Musikschulzentrums Sunnegrund 1",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "6-6-4",
-   "path": "6-6-4",
+   "path": "6/6-6-4",
    "id": "CRS, Beschluss vom 2017-05-01",
    "eli": null,
    "title": "Richtlinie über die Benützung und den Betrieb der Sportanlagen Eschfeld",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "6-6-5",
-   "path": "6-6-5",
+   "path": "6/6-6-5",
    "id": "CRS, Beschluss vom 2018-03-05",
    "eli": null,
    "title": "Richtlinie über die Benützung und den Betrieb der Tennisanlage im Sunnegrund",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "6-6-10-ilb",
-   "path": "6-6-10-ilb",
+   "path": "6/6-6-10-ilb",
    "id": "CRS 2026-15",
    "eli": null,
    "title": "Immobilienleitbild",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "7-1-1-bo",
-   "path": "7-1-1-bo",
+   "path": "7/7-1-1-bo",
    "id": "CRS, Beschluss vom 2004-11-28",
    "eli": null,
    "title": "Bauordnung der Gemeinde Steinhausen",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "7-1-2-parkr",
-   "path": "7-1-2-parkr",
+   "path": "7/7-1-2-parkr",
    "id": "CRS, Beschluss vom 1992-12-07",
    "eli": null,
    "title": "Parkplatzreglement der Gemeinde Steinhausen",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "7-1-3-gebuhrenordnung-zur-bauordnung",
-   "path": "7-1-3-gebuhrenordnung-zur-bauordnung",
+   "path": "7/7-1-3-gebuhrenordnung-zur-bauordnung",
    "id": "CRS 2026-10",
    "eli": null,
    "title": "Richtlinie über die Baugebühren",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "7-3-1",
-   "path": "7-3-1",
+   "path": "7/7-3-1",
    "id": "CRS, Beschluss vom 2021-11-08",
    "eli": null,
    "title": "Energieleitbild",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "7-3-2",
-   "path": "7-3-2",
+   "path": "7/7-3-2",
    "id": "CRS, Beschluss vom 2024-09-16",
    "eli": null,
    "title": "Richtlinie zur Förderung von Massnahmen in den Bereichen Energie und Klima",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "7-3-3",
-   "path": "7-3-3",
+   "path": "7/7-3-3",
    "id": "CRS 08-2026",
    "eli": null,
    "title": "Verordnung über die Lärmbekämpfung",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "7-4-3-1-ar",
-   "path": "7-4-3-1-ar",
+   "path": "7/7-4-3-1-ar",
    "id": "CRS, Beschluss vom 2024-06-20",
    "eli": null,
    "title": "Abwasserreglement",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "7-4-3-1-1-var",
-   "path": "7-4-3-1-1-var",
+   "path": "7/7-4-3-1-1-var",
    "id": "CRS, Beschluss vom 2025-01-01",
    "eli": null,
    "title": "Vollzugsverordnung zum Abwasserreglement",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "7-6-1-rstra",
-   "path": "7-6-1-rstra",
+   "path": "7/7-6-1-rstra",
    "id": "CRS, Beschluss vom 1999-05-10",
    "eli": null,
    "title": "Strassenreglement der Gemeinde Steinhausen",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "7-6-2",
-   "path": "7-6-2",
+   "path": "7/7-6-2",
    "id": "CRS, Beschluss vom 2000-06-29",
    "eli": null,
    "title": "Reglement über das Reklamewesen",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "7-7-1",
-   "path": "7-7-1",
+   "path": "7/7-7-1",
    "id": "CRS, Beschluss vom 2005-11-07",
    "eli": null,
    "title": "Verordnung über das nächtliche Dauerparkieren auf öffentlichem Grund",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "8-2-1",
-   "path": "8-2-1",
+   "path": "8/8-2-1",
    "id": "CRS, Beschluss vom 2024-03-05",
    "eli": null,
    "title": "Bestattungs- und Friedhofreglement",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "8-2-1-1",
-   "path": "8-2-1-1",
+   "path": "8/8-2-1-1",
    "id": "CRS, Beschluss vom 2024-03-04",
    "eli": null,
    "title": "Richtlinie zum Bestattungs- und Friedhofreglement",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "8-3-1",
-   "path": "8-3-1",
+   "path": "8/8-3-1",
    "id": "CRS, Beschluss vom 1975-05-13",
    "eli": null,
    "title": "Reglement über das Halten von Hunden und die Erhebung der Hundesteuer",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "8-7-1",
-   "path": "8-7-1",
+   "path": "8/8-7-1",
    "id": null,
    "eli": null,
    "title": "Richtlinie über die Vermietung von Alterswohnungen in der Zentrumsüberbauung Dreiklang",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "9-4-1",
-   "path": "9-4-1",
+   "path": "9/9-4-1",
    "id": "CRS 12-2026",
    "eli": null,
    "title": "Richtlinie über die Erhebung der Beherbergungsabgabe",

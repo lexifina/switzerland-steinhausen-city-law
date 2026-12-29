@@ -14,57 +14,57 @@ The text is in German, exactly as the municipality publishes it.
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 2 | oldest version available, then each consolidated version: 5 January 2019 to 1 January 2027 |
-| `1-6-1/` | Strategische Grundsätze 2024 bis 2027 – Digitalisierung (SRS 1.6-1) | 1 | as enacted, 1 October 2024 |
-| `1-6-1-1/` | Pflichtenheft für die Baukommission (SRS 1.6.1-1) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
-| `1-6-1-2/` | Pflichtenheft für die Energie- und Umweltkommission (SRS 1.6.1-2) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
-| `1-6-1-3/` | Pflichtenheft für die Feuerwehrkommission (SRS 1.6.1-3) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
-| `1-6-1-4/` | Pflichtenheft für die Finanzkommission (SRS 1.6.1-4) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
-| `1-6-1-5/` | Pflichtenheft für die Grundstückgewinnsteuerkommission (SRS 1.6.1-5) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
-| `1-6-1-6/` | Pflichtenheft für die Jugendbegleitgruppe (SRS 1.6.1-6) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
-| `1-6-1-7/` | Pflichtenheft für das Stimmbüro (SRS 1.6.1-7) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 October 2026 |
-| `1-6-1-8/` | Pflichtenheft für die Tiefbaukommission (SRS 1.6.1-8) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
-| `1-6-1-9/` | Pflichtenheft für die Friedhofskommission (SRS 1.6.1-9) | 2 | as enacted, then each consolidated version: 1 October 2024 to 1 January 2027 |
-| `1-6-5/` | Richtlinie über die Bestellung von ständigen Kommissionen (SRS 1.6-5) | 1 | one version (the oldest available), 1 October 2026 |
-| `1-7-1/` | Personalreglement für die Behörden und die Mitarbeitenden (SRS 1.7-1) | 1 | as enacted, 1 January 2024 |
-| `2-1-1/` | Richtlinie über die Gebühren im Beurkundungswesen (SRS 2.1-1) | 2 | oldest version available, then each consolidated version: 1 January 2016 to 1 January 2026 |
-| `4-1-1/` | Reglement über die familien- und schulergänzende Kinderbetreuung (SRS 4.1-1) | 1 | one version (the oldest available), 1 August 2017 |
-| `4-1-1-1/` | Richtlinie über die familien- und schulergänzende Kinderbetreuung (SRS 4.1-1.1) | 2 | oldest version available, then each consolidated version: 1 January 2021 to 1 September 2026 |
-| `4-2-1/` | Reglement für die Benutzung von elektronischen Kommunikationsmittel, Internet und E-Mail an den Schulen (SRS 4.2-1) | 1 | as enacted, 1 January 2008 |
-| `4-2-2/` | Reglement über den Schulzahnarzt-Dienst (SRS 4.2-2) | 1 | as enacted, 1 August 2021 |
-| `4-2-2-1/` | Richtlinie zum Reglement über den Schulzahnarzt-Dienst (SRS 4.2-2.1) | 1 | as enacted, 1 August 2021 |
-| `4-2-3/` | Schul- und Disziplinarordnung der Schule Steinhausen (SRS 4.2-3) | 1 | as enacted, 1 August 2025 |
-| `4-3-1/` | Reglement der Musikschule (SRS 4.3-1) | 1 | as enacted, 1 August 2019 |
-| `4-3-1-1/` | Richtlinie der Musikschule (SRS 4.3-1.1) | 1 | as enacted, 1 August 2019 |
-| `4-7-1/` | Richtlinie für Ehrungen (SRS 4.7-1) | 1 | as enacted, 1 April 2020 |
-| `4-7-2/` | Richtlinie über die Benützung der Bibliothek (SRS 4.7-2) | 1 | as enacted, 1 January 2025 |
-| `4-8-1/` | Richtlinie zur Förderung der Vereine (SRS 4.8-1) | 2 | oldest version available, then each consolidated version: 28 October 2024 to 1 January 2026 |
-| `5-3-1/` | Reglement Notorganisation (SRS 5.3-1) | 1 | as enacted, 12 August 2002 |
-| `5-5-1/` | Feuerwehr-Reglement (SRS 5.5-1) | 1 | as enacted, 23 July 2010 |
-| `5-5-1-1/` | Richtlinie zum Feuerwehrreglement (SRS 5.5-1.1) | 1 | one version (the oldest available), 1 January 2022 |
-| `6-1-1/` | Finanzstrategie der Gemeinde Steinhausen für die Jahre 2021 bis 2028 (SRS 6.1-1) | 1 | as enacted, 21 September 2020 |
-| `6-6-1/` | Richtlinie über die Benützung von öffentlichen Anlagen (SRS 6.6-1) | 1 | as enacted, 1 January 2021 |
-| `6-6-2/` | Richtlinie über die Benützung und den Betrieb der Sportanlage Feldheim (SRS 6.6-2) | 1 | as enacted, 1 January 2018 |
-| `6-6-3/` | Richtlinie über die Benützung und den Betrieb des Musikschulzentrums Sunnegrund 1 (SRS 6.6-3) | 1 | one version (the oldest available), 25 May 2020 |
-| `6-6-4/` | Richtlinie über die Benützung und den Betrieb der Sportanlagen Eschfeld (SRS 6.6-4) | 1 | as enacted, 1 January 2018 |
-| `6-6-5/` | Richtlinie über die Benützung und den Betrieb der Tennisanlage im Sunnegrund (SRS 6.6-5) | 1 | as enacted, 6 March 2018 |
-| `6-6-10-ilb/` | Immobilienleitbild (SRS 6.6-10) | 1 | as enacted, 9 December 2024 |
-| `7-1-1-bo/` | Bauordnung der Gemeinde Steinhausen (SRS 7.1-1) | 2 | as enacted, then each consolidated version: 20 September 2005 to 2 April 2026 |
-| `7-1-2-parkr/` | Parkplatzreglement der Gemeinde Steinhausen (SRS 7.1-2) | 2 | as enacted, then each consolidated version: 14 February 1995 to 14 April 2026 |
-| `7-1-3-gebuhrenordnung-zur-bauordnung/` | Richtlinie über die Baugebühren (SRS 7.1-3) | 1 | as enacted, 2 April 2026 |
-| `7-3-1/` | Energieleitbild (SRS 7.3-1) | 1 | as enacted, 8 November 2021 |
-| `7-3-2/` | Richtlinie zur Förderung von Massnahmen in den Bereichen Energie und Klima (SRS 7.3-2) | 1 | as enacted, 1 January 2025 |
-| `7-3-3/` | Verordnung über die Lärmbekämpfung (SRS 7.3-3) | 1 | as enacted, 18 May 1971 |
-| `7-4-3-1-ar/` | Abwasserreglement (SRS 7.4.3-1) | 1 | as enacted, 1 January 2025 |
-| `7-4-3-1-1-var/` | Vollzugsverordnung zum Abwasserreglement (SRS 7.4.3-1.1) | 1 | as enacted, 1 January 2025 |
-| `7-6-1-rstra/` | Strassenreglement der Gemeinde Steinhausen (SRS 7.6-1) | 2 | as enacted, then each consolidated version: 13 July 1999 to 14 April 2026 |
-| `7-6-2/` | Reglement über das Reklamewesen (SRS 7.6-2) | 1 | as enacted, 24 October 2000 |
-| `7-7-1/` | Verordnung über das nächtliche Dauerparkieren auf öffentlichem Grund (SRS 7.7-1) | 1 | as enacted, 1 January 2006 |
-| `8-2-1/` | Bestattungs- und Friedhofreglement (SRS 8.2-1) | 1 | as enacted, 1 January 2025 |
-| `8-2-1-1/` | Richtlinie zum Bestattungs- und Friedhofreglement (SRS 8.2-1.1) | 1 | as enacted, 1 January 2025 |
-| `8-3-1/` | Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (SRS 8.3-1) | 1 | as enacted, 1 January 1976 |
-| `8-7-1/` | Richtlinie über die Vermietung von Alterswohnungen in der Zentrumsüberbauung Dreiklang (SRS 8.7-1) | 1 | one version (the oldest available), 13 March 2017 |
-| `9-4-1/` | Richtlinie über die Erhebung der Beherbergungsabgabe (SRS 9.4-1) | 2 | as enacted, then each consolidated version: 1 January 2015 to 1 January 2027 |
+| `1/1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 2 | oldest version available, then each consolidated version: 5 January 2019 to 1 January 2027 |
+| `1/1-6-1/` | Strategische Grundsätze 2024 bis 2027 – Digitalisierung (SRS 1.6-1) | 1 | as enacted, 1 October 2024 |
+| `1/1-6-1-1/` | Pflichtenheft für die Baukommission (SRS 1.6.1-1) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
+| `1/1-6-1-2/` | Pflichtenheft für die Energie- und Umweltkommission (SRS 1.6.1-2) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
+| `1/1-6-1-3/` | Pflichtenheft für die Feuerwehrkommission (SRS 1.6.1-3) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
+| `1/1-6-1-4/` | Pflichtenheft für die Finanzkommission (SRS 1.6.1-4) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
+| `1/1-6-1-5/` | Pflichtenheft für die Grundstückgewinnsteuerkommission (SRS 1.6.1-5) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
+| `1/1-6-1-6/` | Pflichtenheft für die Jugendbegleitgruppe (SRS 1.6.1-6) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
+| `1/1-6-1-7/` | Pflichtenheft für das Stimmbüro (SRS 1.6.1-7) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 October 2026 |
+| `1/1-6-1-8/` | Pflichtenheft für die Tiefbaukommission (SRS 1.6.1-8) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 January 2027 |
+| `1/1-6-1-9/` | Pflichtenheft für die Friedhofskommission (SRS 1.6.1-9) | 2 | as enacted, then each consolidated version: 1 October 2024 to 1 January 2027 |
+| `1/1-6-5/` | Richtlinie über die Bestellung von ständigen Kommissionen (SRS 1.6-5) | 1 | one version (the oldest available), 1 October 2026 |
+| `1/1-7-1/` | Personalreglement für die Behörden und die Mitarbeitenden (SRS 1.7-1) | 1 | as enacted, 1 January 2024 |
+| `2/2-1-1/` | Richtlinie über die Gebühren im Beurkundungswesen (SRS 2.1-1) | 2 | oldest version available, then each consolidated version: 1 January 2016 to 1 January 2026 |
+| `4/4-1-1/` | Reglement über die familien- und schulergänzende Kinderbetreuung (SRS 4.1-1) | 1 | one version (the oldest available), 1 August 2017 |
+| `4/4-1-1-1/` | Richtlinie über die familien- und schulergänzende Kinderbetreuung (SRS 4.1-1.1) | 2 | oldest version available, then each consolidated version: 1 January 2021 to 1 September 2026 |
+| `4/4-2-1/` | Reglement für die Benutzung von elektronischen Kommunikationsmittel, Internet und E-Mail an den Schulen (SRS 4.2-1) | 1 | as enacted, 1 January 2008 |
+| `4/4-2-2/` | Reglement über den Schulzahnarzt-Dienst (SRS 4.2-2) | 1 | as enacted, 1 August 2021 |
+| `4/4-2-2-1/` | Richtlinie zum Reglement über den Schulzahnarzt-Dienst (SRS 4.2-2.1) | 1 | as enacted, 1 August 2021 |
+| `4/4-2-3/` | Schul- und Disziplinarordnung der Schule Steinhausen (SRS 4.2-3) | 1 | as enacted, 1 August 2025 |
+| `4/4-3-1/` | Reglement der Musikschule (SRS 4.3-1) | 1 | as enacted, 1 August 2019 |
+| `4/4-3-1-1/` | Richtlinie der Musikschule (SRS 4.3-1.1) | 1 | as enacted, 1 August 2019 |
+| `4/4-7-1/` | Richtlinie für Ehrungen (SRS 4.7-1) | 1 | as enacted, 1 April 2020 |
+| `4/4-7-2/` | Richtlinie über die Benützung der Bibliothek (SRS 4.7-2) | 1 | as enacted, 1 January 2025 |
+| `4/4-8-1/` | Richtlinie zur Förderung der Vereine (SRS 4.8-1) | 2 | oldest version available, then each consolidated version: 28 October 2024 to 1 January 2026 |
+| `5/5-3-1/` | Reglement Notorganisation (SRS 5.3-1) | 1 | as enacted, 12 August 2002 |
+| `5/5-5-1/` | Feuerwehr-Reglement (SRS 5.5-1) | 1 | as enacted, 23 July 2010 |
+| `5/5-5-1-1/` | Richtlinie zum Feuerwehrreglement (SRS 5.5-1.1) | 1 | one version (the oldest available), 1 January 2022 |
+| `6/6-1-1/` | Finanzstrategie der Gemeinde Steinhausen für die Jahre 2021 bis 2028 (SRS 6.1-1) | 1 | as enacted, 21 September 2020 |
+| `6/6-6-1/` | Richtlinie über die Benützung von öffentlichen Anlagen (SRS 6.6-1) | 1 | as enacted, 1 January 2021 |
+| `6/6-6-2/` | Richtlinie über die Benützung und den Betrieb der Sportanlage Feldheim (SRS 6.6-2) | 1 | as enacted, 1 January 2018 |
+| `6/6-6-3/` | Richtlinie über die Benützung und den Betrieb des Musikschulzentrums Sunnegrund 1 (SRS 6.6-3) | 1 | one version (the oldest available), 25 May 2020 |
+| `6/6-6-4/` | Richtlinie über die Benützung und den Betrieb der Sportanlagen Eschfeld (SRS 6.6-4) | 1 | as enacted, 1 January 2018 |
+| `6/6-6-5/` | Richtlinie über die Benützung und den Betrieb der Tennisanlage im Sunnegrund (SRS 6.6-5) | 1 | as enacted, 6 March 2018 |
+| `6/6-6-10-ilb/` | Immobilienleitbild (SRS 6.6-10) | 1 | as enacted, 9 December 2024 |
+| `7/7-1-1-bo/` | Bauordnung der Gemeinde Steinhausen (SRS 7.1-1) | 2 | as enacted, then each consolidated version: 20 September 2005 to 2 April 2026 |
+| `7/7-1-2-parkr/` | Parkplatzreglement der Gemeinde Steinhausen (SRS 7.1-2) | 2 | as enacted, then each consolidated version: 14 February 1995 to 14 April 2026 |
+| `7/7-1-3-gebuhrenordnung-zur-bauordnung/` | Richtlinie über die Baugebühren (SRS 7.1-3) | 1 | as enacted, 2 April 2026 |
+| `7/7-3-1/` | Energieleitbild (SRS 7.3-1) | 1 | as enacted, 8 November 2021 |
+| `7/7-3-2/` | Richtlinie zur Förderung von Massnahmen in den Bereichen Energie und Klima (SRS 7.3-2) | 1 | as enacted, 1 January 2025 |
+| `7/7-3-3/` | Verordnung über die Lärmbekämpfung (SRS 7.3-3) | 1 | as enacted, 18 May 1971 |
+| `7/7-4-3-1-ar/` | Abwasserreglement (SRS 7.4.3-1) | 1 | as enacted, 1 January 2025 |
+| `7/7-4-3-1-1-var/` | Vollzugsverordnung zum Abwasserreglement (SRS 7.4.3-1.1) | 1 | as enacted, 1 January 2025 |
+| `7/7-6-1-rstra/` | Strassenreglement der Gemeinde Steinhausen (SRS 7.6-1) | 2 | as enacted, then each consolidated version: 13 July 1999 to 14 April 2026 |
+| `7/7-6-2/` | Reglement über das Reklamewesen (SRS 7.6-2) | 1 | as enacted, 24 October 2000 |
+| `7/7-7-1/` | Verordnung über das nächtliche Dauerparkieren auf öffentlichem Grund (SRS 7.7-1) | 1 | as enacted, 1 January 2006 |
+| `8/8-2-1/` | Bestattungs- und Friedhofreglement (SRS 8.2-1) | 1 | as enacted, 1 January 2025 |
+| `8/8-2-1-1/` | Richtlinie zum Bestattungs- und Friedhofreglement (SRS 8.2-1.1) | 1 | as enacted, 1 January 2025 |
+| `8/8-3-1/` | Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (SRS 8.3-1) | 1 | as enacted, 1 January 1976 |
+| `8/8-7-1/` | Richtlinie über die Vermietung von Alterswohnungen in der Zentrumsüberbauung Dreiklang (SRS 8.7-1) | 1 | one version (the oldest available), 13 March 2017 |
+| `9/9-4-1/` | Richtlinie über die Erhebung der Beherbergungsabgabe (SRS 9.4-1) | 2 | as enacted, then each consolidated version: 1 January 2015 to 1 January 2027 |
 
 ## Source
 
