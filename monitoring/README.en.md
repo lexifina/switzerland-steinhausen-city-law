@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Steinhausen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:07 UTC, Steinhausen: systematic collection (steinhausen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:07 UTC, Steinhausen: systematic collection (steinhausen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-steinhausen-city-20270102t150749z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:08](checks/2027-01.md#ch-lexwork-steinhausen-city-20270102t140819z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-steinhausen-city-20270102t130730z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-steinhausen-city-20270102t120932z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-steinhausen-city-20270102t110654z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:07](checks/2027-01.md#ch-lexwork-steinhausen-city-20270102t100701z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-steinhausen-city-20270102t080817z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:01](checks/2027-01.md#ch-lexwork-steinhausen-city-20270102t050101z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-steinhausen-city-20270101t140855z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:08](checks/2027-01.md#ch-lexwork-steinhausen-city-20270101t130806z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-steinhausen-city-20270101t120744z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-steinhausen-city-20270101t110739z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-steinhausen-city-20270101t100743z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-steinhausen-city-20270101t090750z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-steinhausen-city-20270101t080746z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:20](checks/2027-01.md#ch-lexwork-steinhausen-city-20270101t052006z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:10](checks/2026-12.md#ch-lexwork-steinhausen-city-20261231t111041z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-steinhausen-city-20261231t051750z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261229t150735z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261229t140742z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-steinhausen-city-20261229t130737z) | lexwork-steinhausen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:28](checks/2026-12.md#ch-lexwork-steinhausen-city-20261206t062836z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 4 (0) | no change | — |
 | [2026-12-05 06:18](checks/2026-12.md#ch-lexwork-steinhausen-city-20261205t061856z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 2 (0) | no change | — |
 | [2026-12-04 06:24](checks/2026-12.md#ch-lexwork-steinhausen-city-20261204t062442z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 2 (0) | no change | — |
-| [2026-12-03 06:20](checks/2026-12.md#ch-lexwork-steinhausen-city-20261203t062049z) | lexwork-steinhausen-city | 17 | 0 | 1 | 0 | 2 (0) | changes found | [2](https://github.com/lexifina/switzerland-steinhausen-city-law/compare/9fa269885e6b...e1e178eabd32) |
-| [2026-12-02 06:30](checks/2026-12.md#ch-lexwork-steinhausen-city-20261202t063055z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 2 (0) | no change | — |
-| [2026-12-01 06:57](checks/2026-12.md#ch-lexwork-steinhausen-city-20261201t065750z) | lexwork-steinhausen-city | 16 | 0 | 0 | 0 | 7 (0) | no change | — |
-| [2026-11-30 06:59](checks/2026-11.md#ch-lexwork-steinhausen-city-20261130t065944z) | lexwork-steinhausen-city | 17 | 0 | 0 | 0 | 7 (0) | no change | — |
 
 ## Check it yourself
 
